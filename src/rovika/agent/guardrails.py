@@ -16,7 +16,7 @@ INJECTION_PATTERNS = [
 PII_PATTERNS = {
     "EMAIL": r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b",
     "PHONE": r"(?<![A-Za-z0-9])(?:\+91[- ]?)?[6-9]\d{9}(?![A-Za-z0-9])",
-    "CARD": r"(?<!\d)(?:\d[ -]?){13,19}(?!\d)",
+    "CARD": r"(?<![A-Za-z0-9])(?:\d[ -]?){13,19}(?![A-Za-z0-9])",
 }
 
 BUSINESS_KEYWORDS = {
