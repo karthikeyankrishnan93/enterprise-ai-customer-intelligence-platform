@@ -1,0 +1,40 @@
+{
+  "dataset_name": "rovika_support_ticket_nlp",
+  "version": "2.0",
+  "synthetic_data": true,
+  "random_seed": 42,
+  "record_count": 5000,
+  "unique_ticket_ids": 5000,
+  "unique_ticket_texts": 5000,
+  "duplicate_ticket_text_count": 0,
+  "category_distribution": {
+    "Technical": 1000,
+    "Billing": 1000,
+    "Account": 1000,
+    "Feature Request": 1000,
+    "General": 1000
+  },
+  "priority_distribution": {
+    "High": 1175,
+    "Low": 1659,
+    "Medium": 1552,
+    "Critical": 614
+  },
+  "sentiment_distribution": {
+    "Negative": 2227,
+    "Positive": 946,
+    "Neutral": 1827
+  },
+  "intent_distribution": {
+    "Incident": 1016,
+    "Complaint": 965,
+    "Question": 1674,
+    "Request": 1345
+  },
+  "entity_counts": {
+    "PERSON": 3834,
+    "DATE": 3501,
+    "MONEY": 2797
+  },
+  "label_source": "Scenario metadata associated with ticket language; synthetic labels, not independently human annotated."
+}

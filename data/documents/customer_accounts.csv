@@ -1,0 +1,7 @@
+﻿customer_id,customer_name,industry,plan,account_status,country
+CUS-001,Aster Retail,Retail,Enterprise,Active,India
+CUS-002,BluePeak Systems,Technology,Professional,Active,India
+CUS-003,Cedar Finance,Finance,Enterprise,Active,Singapore
+CUS-004,Delta Logistics,Logistics,Basic,At Risk,India
+CUS-005,Evergreen Health,Healthcare,Professional,Active,UAE
+CUS-006,Falcon Manufacturing,Manufacturing,Basic,Inactive,India

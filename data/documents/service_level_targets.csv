@@ -1,0 +1,5 @@
+﻿priority,first_response_target_hours,resolution_target_hours,escalation_team
+Critical,1,4,Incident Response
+High,4,12,Support Lead
+Medium,8,24,Customer Support
+Low,24,72,Customer Support

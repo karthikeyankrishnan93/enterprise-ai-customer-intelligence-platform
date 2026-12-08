@@ -1,0 +1,124 @@
+{
+    "dataset": "C:\\rovika_enterprise_ai_platform\\data\\nlp\\raw\\support_tickets_nlp_v2.json",
+    "expected_record_count": 5000,
+    "actual_record_count": 5000,
+    "structural_validation_passed": true,
+    "error_count": 0,
+    "errors": [],
+    "errors_truncated": false,
+    "warning_count": 1,
+    "warnings": [
+        "Entity-normalized repeated templates were detected. Randomized entities do not establish semantic diversity."
+    ],
+    "duplicate_analysis": {
+        "unique_ticket_ids": 5000,
+        "duplicate_ticket_id_groups": 0,
+        "duplicate_ticket_text_groups": 0,
+        "exact_duplicate_text_examples": []
+    },
+    "missing_field_counts": {},
+    "label_distributions": {
+        "category": {
+            "Technical": 1000,
+            "Billing": 1000,
+            "Account": 1000,
+            "Feature Request": 1000,
+            "General": 1000
+        },
+        "priority": {
+            "High": 1175,
+            "Low": 1659,
+            "Medium": 1552,
+            "Critical": 614
+        },
+        "sentiment": {
+            "Negative": 2227,
+            "Positive": 946,
+            "Neutral": 1827
+        },
+        "intent": {
+            "Incident": 1016,
+            "Complaint": 965,
+            "Question": 1674,
+            "Request": 1345
+        }
+    },
+    "entity_analysis": {
+        "entity_counts": {
+            "PERSON": 3834,
+            "DATE": 3501,
+            "MONEY": 2797
+        },
+        "records_with_entity_type": {
+            "PERSON": 3834,
+            "DATE": 3501,
+            "MONEY": 2797
+        },
+        "records_missing_entity_type": {
+            "DATE": 1499,
+            "MONEY": 2203,
+            "PERSON": 1166
+        },
+        "invalid_entity_counts": {}
+    },
+    "text_length_statistics": {
+        "minimum_characters": 132,
+        "maximum_characters": 359,
+        "average_characters": 266.67
+    },
+    "template_repetition_analysis": {
+        "unique_entity_normalized_templates": 4990,
+        "repeated_template_groups": 10,
+        "records_in_repeated_template_groups": 20,
+        "top_repeated_templates": [
+            {
+                "normalized_template": "Could you please look into this matter? My name is <PERSON> and I am contacting you about our account. Recently, we found that kindly update the billing address on our account. I would appreciate an update from your team.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "Hello support team, My name is <PERSON> and I am contacting you about our account. We are experiencing a situation where the payment status is stuck and our business access is blocked. The relevant date is <DATE> . Please let me know how this can be resolved.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "I need assistance with the following issue. My name is <PERSON> and I am contacting you about our account. The problem we need help with is that our company account has been locked and all employees have lost access. The related charge is INR <MONEY> . Kindly advise us on the next steps.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "Could you please look into this matter? My name is <PERSON> and I am contacting you about our account. We are experiencing a situation where our team members are unable to access their accounts. The amount under review is INR <MONEY> . Please investigate and share your findings.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "Hello support team, My name is <PERSON> and I am contacting you about our account. We are experiencing a situation where is it possible to schedule reports for delivery. I would appreciate an update from your team.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "I am contacting your team regarding a problem. My name is <PERSON> and I am contacting you about our account. We are experiencing a situation where the account login page keeps rejecting our access request. The relevant date is <DATE> . Please let me know how this can be resolved.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "I would like to report the following concern. My name is <PERSON> and I am contacting you about our account. Recently, we found that we are struggling with repetitive manual exports and need automation. The related charge is INR <MONEY> . Please help us resolve this matter.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "I need assistance with the following issue. My name is <PERSON> and I am contacting you about our account. The problem we need help with is that the organization account is inaccessible during an important business operation. Thank you for your assistance.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "Could you please look into this matter? My name is <PERSON> and I am contacting you about our account. Our team has noticed that is custom dashboard configuration available in our subscription. The relevant date is <DATE> . Please let me know how this can be resolved.",
+                "occurrences": 2
+            },
+            {
+                "normalized_template": "I am reaching out because we need support. My name is <PERSON> and I am contacting you about our account. We are experiencing a situation where why am I unable to view the account settings. Kindly advise us on the next steps.",
+                "occurrences": 2
+            }
+        ],
+        "semantic_diversity_requires_review": true,
+        "note": "Entity normalization replaces annotated PERSON, DATE and MONEY spans. Repeated normalized text indicates template reuse; it is not, by itself, proof of label leakage or semantic equivalence."
+    },
+    "data_limitations": [
+        "The dataset is synthetic.",
+        "Labels are generated from scenario metadata and are not independent human annotations.",
+        "Unique ticket text does not prove semantic diversity.",
+        "Structural validation does not establish model readiness or real-world generalization."
+    ]
+}

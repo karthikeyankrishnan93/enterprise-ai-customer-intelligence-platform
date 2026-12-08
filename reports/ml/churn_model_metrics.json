@@ -1,0 +1,125 @@
+{
+    "experiment": "Customer Churn Classification",
+    "target": "churned",
+    "training_rows": 400,
+    "testing_rows": 100,
+    "class_distribution": {
+        "not_churned": 404,
+        "churned": 96
+    },
+    "training_class_distribution": {
+        "not_churned": 323,
+        "churned": 77
+    },
+    "cross_validation_folds": 5,
+    "random_state": 42,
+    "selection_metric": "cross_validation_f1",
+    "best_model": "Random Forest",
+    "model_comparison": {
+        "Logistic Regression": {
+            "cross_validation": {
+                "f1_mean": 0.5066298877274488,
+                "f1_std": 0.07620829947820153,
+                "roc_auc_mean": 0.7707015224358974,
+                "precision_mean": 0.404941724941725,
+                "recall_mean": 0.6900000000000001
+            },
+            "holdout": {
+                "accuracy": 0.71,
+                "precision": 0.375,
+                "recall": 0.7894736842105263,
+                "f1": 0.5084745762711864,
+                "roc_auc": 0.7764782326185835,
+                "confusion_matrix": [
+                    [
+                        56,
+                        25
+                    ],
+                    [
+                        4,
+                        15
+                    ]
+                ]
+            }
+        },
+        "Decision Tree": {
+            "cross_validation": {
+                "f1_mean": 0.4287394674755646,
+                "f1_std": 0.08512259951753927,
+                "roc_auc_mean": 0.6880299479166666,
+                "precision_mean": 0.32530952380952377,
+                "recall_mean": 0.6333333333333333
+            },
+            "holdout": {
+                "accuracy": 0.68,
+                "precision": 0.3142857142857143,
+                "recall": 0.5789473684210527,
+                "f1": 0.4074074074074074,
+                "roc_auc": 0.7322936972059779,
+                "confusion_matrix": [
+                    [
+                        57,
+                        24
+                    ],
+                    [
+                        8,
+                        11
+                    ]
+                ]
+            }
+        },
+        "Random Forest": {
+            "cross_validation": {
+                "f1_mean": 0.5366049273307338,
+                "f1_std": 0.06221614800560175,
+                "roc_auc_mean": 0.8067912660256411,
+                "precision_mean": 0.5744114219114219,
+                "recall_mean": 0.5058333333333334
+            },
+            "holdout": {
+                "accuracy": 0.74,
+                "precision": 0.36,
+                "recall": 0.47368421052631576,
+                "f1": 0.4090909090909091,
+                "roc_auc": 0.7634827810266407,
+                "confusion_matrix": [
+                    [
+                        65,
+                        16
+                    ],
+                    [
+                        10,
+                        9
+                    ]
+                ]
+            }
+        },
+        "XGBoost": {
+            "cross_validation": {
+                "f1_mean": 0.49835658594279286,
+                "f1_std": 0.08823989457623475,
+                "roc_auc_mean": 0.7643699919871795,
+                "precision_mean": 0.5141029249388382,
+                "recall_mean": 0.49083333333333334
+            },
+            "holdout": {
+                "accuracy": 0.73,
+                "precision": 0.3181818181818182,
+                "recall": 0.3684210526315789,
+                "f1": 0.34146341463414637,
+                "roc_auc": 0.7089018843404808,
+                "confusion_matrix": [
+                    [
+                        66,
+                        15
+                    ],
+                    [
+                        12,
+                        7
+                    ]
+                ]
+            }
+        }
+    },
+    "saved_model": "artifacts\\ml\\churn_model.joblib"
+}

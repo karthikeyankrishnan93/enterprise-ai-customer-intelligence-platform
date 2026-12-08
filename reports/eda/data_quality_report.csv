@@ -1,0 +1,5 @@
+dataset,rows,columns,missing_cells,duplicate_rows
+Customers,500,18,0,0
+Sales transactions,2500,9,0,0
+Support tickets,800,11,0,0
+Customer sales summary,498,5,0,0

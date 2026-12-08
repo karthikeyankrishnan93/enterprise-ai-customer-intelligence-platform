@@ -1,0 +1,6 @@
+﻿feedback_id,customer_id,rating,sentiment,feedback_date,feedback_topic
+FDB-001,CUS-001,5,Positive,2026-10-02,Ease of use
+FDB-002,CUS-002,3,Neutral,2026-10-05,Reporting
+FDB-003,CUS-003,2,Negative,2026-10-09,Support response
+FDB-004,CUS-004,4,Positive,2026-10-14,Product features
+FDB-005,CUS-005,3,Neutral,2026-10-18,Billing clarity

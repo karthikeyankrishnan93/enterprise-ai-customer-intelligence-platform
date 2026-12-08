@@ -1,0 +1,53 @@
+{
+    "experiment": "Customer Revenue Prediction",
+    "target": "total_revenue",
+    "training_rows": 400,
+    "testing_rows": 100,
+    "cross_validation_folds": 5,
+    "random_state": 42,
+    "target_scaling": "StandardScaler inside TransformedTargetRegressor",
+    "selection_metric": "cross_validation_rmse",
+    "best_model": "Lasso",
+    "model_comparison": {
+        "Linear Regression": {
+            "cross_validation": {
+                "rmse_mean": 22714.818926344866,
+                "rmse_std": 833.9445566544573,
+                "mae_mean": 17963.56505595245,
+                "r2_mean": -0.09128637016318057
+            },
+            "holdout": {
+                "mae": 17264.065724288084,
+                "rmse": 21404.980723477565,
+                "r2": -0.082541102224855
+            }
+        },
+        "Ridge": {
+            "cross_validation": {
+                "rmse_mean": 22693.58806245721,
+                "rmse_std": 837.7522575262752,
+                "mae_mean": 17945.45643071517,
+                "r2_mean": -0.08924740686576235
+            },
+            "holdout": {
+                "mae": 17248.092007344716,
+                "rmse": 21387.899592239024,
+                "r2": -0.08081406037640759
+            }
+        },
+        "Lasso": {
+            "cross_validation": {
+                "rmse_mean": 22438.622763369112,
+                "rmse_std": 856.9156070543835,
+                "mae_mean": 17762.051159553692,
+                "r2_mean": -0.06503180222202376
+            },
+            "holdout": {
+                "mae": 16769.453313532973,
+                "rmse": 20915.191484091756,
+                "r2": -0.03356644800734321
+            }
+        }
+    },
+    "saved_model": "artifacts\\ml\\revenue_model.joblib"
+}

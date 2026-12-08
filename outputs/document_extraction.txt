@@ -1,0 +1,630 @@
+
+
+================================================================================
+FILE: policy_business_continuity_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Business Continuity Policy
+Department: Operations
+Document date: 2026-12-06
+Purpose
+Prepare teams to maintain essential services during disruptions.
+Policy Requirements
+1. Critical business processes must have identified owners.
+2. Recovery priorities must be documented.
+3. Contact and escalation details must be maintained.
+4. Continuity exercises should be recorded and reviewed.
+Document Ownership
+Policy owner: Business Continuity Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_customer_complaint_management_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Customer Complaint Management Policy
+Department: Customer Support
+Document date: 2026-12-06
+Purpose
+Ensure customer complaints are recorded, tracked, and resolved consistently.
+Policy Requirements
+1. Every complaint must receive a unique ticket reference.
+2. Support staff must record the issue and customer impact.
+3. Unresolved high-priority complaints must be escalated.
+4. Resolution details must be recorded before ticket closure.
+Document Ownership
+Policy owner: Customer Support Lead
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_customer_data_confidentiality_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Customer Data Confidentiality Policy
+Department: Information Security
+Document date: 2026-12-06
+Purpose
+Protect customer information from unauthorized access, use, or disclosure.
+Policy Requirements
+1. Customer records may only be accessed for authorized business purposes.
+2. Employees must not share customer information with unauthorized persons.
+3. Customer data must be stored only in approved company systems.
+4. Suspected data exposure must be reported to the IT security team.
+Document Ownership
+Policy owner: Information Security Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_customer_onboarding_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Customer Onboarding Policy
+Department: Customer Success
+Document date: 2026-12-06
+Purpose
+Provide a consistent onboarding experience for new customers.
+Policy Requirements
+1. Customer requirements must be recorded before onboarding begins.
+2. Assigned owners must be identified for onboarding activities.
+3. Access permissions must follow the approved customer scope.
+4. Completion status must be documented.
+Document Ownership
+Policy owner: Customer Success Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_data_retention_and_disposal_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Data Retention and Disposal Policy
+Department: Information Governance
+Document date: 2026-12-06
+Purpose
+Manage business records throughout their approved retention lifecycle.
+Policy Requirements
+1. Records must be retained according to approved schedules.
+2. Employees must not independently delete business records.
+3. Disposal must use approved secure processes.
+4. Legal or audit holds must be respected.
+Document Ownership
+Policy owner: Information Governance Lead
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_employee_leave_and_attendance_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Employee Leave and Attendance Policy
+Department: Human Resources
+Document date: 2026-12-06
+Purpose
+Maintain consistent attendance records and transparent leave procedures.
+Policy Requirements
+1. Employees should record attendance through the approved system.
+2. Planned leave should be requested before the leave period begins.
+3. Emergency absence must be communicated to the reporting manager.
+4. Leave approval is subject to team capacity and company rules.
+Document Ownership
+Policy owner: HR Operations Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_employee_onboarding_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Employee Onboarding Policy
+Department: Human Resources
+Document date: 2026-12-06
+Purpose
+Coordinate employee joining activities and required access.
+Policy Requirements
+1. Employee records must be maintained in approved HR systems.
+2. Access must match the employee's role and responsibilities.
+3. Required policy acknowledgements must be recorded.
+4. Equipment allocation must be tracked.
+Document Ownership
+Policy owner: HR Onboarding Lead
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_information_security_incident_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Information Security Incident Policy
+Department: Information Security
+Document date: 2026-12-06
+Purpose
+Ensure security incidents are reported and handled consistently.
+Policy Requirements
+1. Employees must report suspected security incidents promptly.
+2. Evidence must be preserved without unauthorized alteration.
+3. Incident details must be shared only with authorized responders.
+4. Containment and recovery actions must be documented.
+Document Ownership
+Policy owner: Security Incident Lead
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_invoice_and_billing_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Invoice and Billing Policy
+Department: Finance
+Document date: 2026-12-06
+Purpose
+Support accurate billing and traceable invoice records.
+Policy Requirements
+1. Invoices must reference an approved customer transaction.
+2. Billing details must be checked before invoice release.
+3. Credit adjustments require documented authorization.
+4. Payment status must be updated in the finance system.
+Document Ownership
+Policy owner: Finance Operations Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_password_and_account_security_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Password and Account Security Policy
+Department: Information Security
+Document date: 2026-12-06
+Purpose
+Reduce the risk of compromised employee and service accounts.
+Policy Requirements
+1. Passwords must not be shared with colleagues.
+2. Multi-factor authentication must be enabled where supported.
+3. Suspicious login notifications must be reported promptly.
+4. Default credentials must be changed before a system is used.
+Document Ownership
+Policy owner: IT Security Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_product_change_management_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Product Change Management Policy
+Department: Product and Engineering
+Document date: 2026-12-06
+Purpose
+Ensure product changes are reviewed, tested, and traceable.
+Policy Requirements
+1. Changes must have a documented purpose and owner.
+2. Material changes require impact assessment.
+3. Testing evidence must be retained before release.
+4. Rollback considerations must be documented for significant releases.
+Document Ownership
+Policy owner: Engineering Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_remote_work_and_device_usage_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Remote Work and Device Usage Policy
+Department: Human Resources
+Document date: 2026-12-06
+Purpose
+Set expectations for secure and productive remote work.
+Policy Requirements
+1. Employees must use approved devices for company work.
+2. Company devices must be protected from unauthorized use.
+3. Sensitive work should not be performed on public computers.
+4. Lost or stolen devices must be reported to IT support.
+Document Ownership
+Policy owner: IT Operations Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_sales_discount_approval_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Sales Discount Approval Policy
+Department: Sales
+Document date: 2026-12-06
+Purpose
+Maintain consistent discount decisions and commercial approvals.
+Policy Requirements
+1. Sales representatives must use the approved price list.
+2. Discounts outside delegated limits require manager approval.
+3. Approved discounts must be recorded against the opportunity.
+4. Verbal approval alone must not replace the documented approval.
+Document Ownership
+Policy owner: Sales Operations Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_service_level_and_support_escalation_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Service Level and Support Escalation Policy
+Department: Customer Support
+Document date: 2026-12-06
+Purpose
+Provide a consistent approach to support priority and escalation.
+Policy Requirements
+1. Tickets must be classified using the approved priority definitions.
+2. High-impact service interruptions require prompt escalation.
+3. Ticket updates must reflect the latest known status.
+4. Resolution time measurements must use recorded timestamps.
+Document Ownership
+Policy owner: Support Operations Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: policy_vendor_management_policy.pdf
+TYPE: PDF
+
+--- PAGE 1 ---
+Vendor Management Policy
+Department: Procurement
+Document date: 2026-12-06
+Purpose
+Promote consistent vendor selection and oversight.
+Policy Requirements
+1. Vendors must be evaluated against business requirements.
+2. Security and privacy risks must be considered.
+3. Commercial commitments require authorized approval.
+4. Vendor performance should be reviewed periodically.
+Document Ownership
+Policy owner: Procurement Manager
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a
+real company policy or legal document.
+
+
+
+================================================================================
+FILE: procedure_business_continuity_policy.docx
+TYPE: DOCX
+Business Continuity Procedure
+Department: Operations
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Prepare teams to maintain essential services during disruptions.
+Procedure
+Identify the affected service and business impact.
+Notify the designated operations owner.
+Follow the documented recovery procedure.
+Record recovery status and lessons learned.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Business Continuity Manager
+
+
+================================================================================
+FILE: procedure_customer_complaint_management_policy.docx
+TYPE: DOCX
+Customer Complaint Management Procedure
+Department: Customer Support
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Ensure customer complaints are recorded, tracked, and resolved consistently.
+Procedure
+Create a support ticket with the customer reference.
+Record the complaint category and priority.
+Assign the ticket to the responsible support team.
+Document the resolution and communicate the outcome.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Customer Support Lead
+
+
+================================================================================
+FILE: procedure_customer_data_confidentiality_policy.docx
+TYPE: DOCX
+Customer Data Confidentiality Procedure
+Department: Information Security
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Protect customer information from unauthorized access, use, or disclosure.
+Procedure
+Verify the business purpose before accessing a customer record.
+Use approved company applications to view or update customer information.
+Share information only with authorized recipients.
+Report suspected unauthorized access to the IT security team.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Information Security Manager
+
+
+================================================================================
+FILE: procedure_customer_onboarding_policy.docx
+TYPE: DOCX
+Customer Onboarding Procedure
+Department: Customer Success
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Provide a consistent onboarding experience for new customers.
+Procedure
+Confirm the customer account and agreed service scope.
+Collect required onboarding information.
+Assign an onboarding owner and target milestones.
+Review setup completion with the customer.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Customer Success Manager
+
+
+================================================================================
+FILE: procedure_data_retention_and_disposal_policy.docx
+TYPE: DOCX
+Data Retention and Disposal Procedure
+Department: Information Governance
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Manage business records throughout their approved retention lifecycle.
+Procedure
+Identify the record type and responsible business owner.
+Check the applicable retention schedule.
+Obtain required authorization for disposal.
+Record the disposal activity where required.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Information Governance Lead
+
+
+================================================================================
+FILE: procedure_employee_leave_and_attendance_policy.docx
+TYPE: DOCX
+Employee Leave and Attendance Procedure
+Department: Human Resources
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Maintain consistent attendance records and transparent leave procedures.
+Procedure
+Open the employee attendance portal.
+Select the required leave dates and leave category.
+Submit the request to the reporting manager.
+Check the portal for approval status before making travel arrangements.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: HR Operations Manager
+
+
+================================================================================
+FILE: procedure_employee_onboarding_policy.docx
+TYPE: DOCX
+Employee Onboarding Procedure
+Department: Human Resources
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Coordinate employee joining activities and required access.
+Procedure
+Confirm the joining date and approved role.
+Complete required employee documentation.
+Coordinate equipment and role-based system access.
+Record induction and policy acknowledgement completion.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: HR Onboarding Lead
+
+
+================================================================================
+FILE: procedure_information_security_incident_policy.docx
+TYPE: DOCX
+Information Security Incident Procedure
+Department: Information Security
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Ensure security incidents are reported and handled consistently.
+Procedure
+Record the observed event and approximate discovery time.
+Notify the IT security response team.
+Follow containment instructions from authorized responders.
+Provide relevant evidence and document follow-up actions.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Security Incident Lead
+
+
+================================================================================
+FILE: procedure_invoice_and_billing_policy.docx
+TYPE: DOCX
+Invoice and Billing Procedure
+Department: Finance
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Support accurate billing and traceable invoice records.
+Procedure
+Verify customer billing information.
+Match the invoice to the approved transaction.
+Review amounts, taxes, and payment terms.
+Record the invoice and track its payment status.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Finance Operations Manager
+
+
+================================================================================
+FILE: procedure_password_and_account_security_policy.docx
+TYPE: DOCX
+Password and Account Security Procedure
+Department: Information Security
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Reduce the risk of compromised employee and service accounts.
+Procedure
+Use the approved identity management portal.
+Create a unique password that meets system requirements.
+Enable multi-factor authentication.
+Contact IT support if account activity appears suspicious.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: IT Security Manager
+
+
+================================================================================
+FILE: procedure_product_change_management_policy.docx
+TYPE: DOCX
+Product Change Management Procedure
+Department: Product and Engineering
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Ensure product changes are reviewed, tested, and traceable.
+Procedure
+Create a change request with scope and expected outcome.
+Assess customer, security, and operational impact.
+Complete review and testing activities.
+Record release approval and post-release observations.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Engineering Manager
+
+
+================================================================================
+FILE: procedure_remote_work_and_device_usage_policy.docx
+TYPE: DOCX
+Remote Work and Device Usage Procedure
+Department: Human Resources
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Set expectations for secure and productive remote work.
+Procedure
+Connect using the approved company access method.
+Confirm that device security updates are current.
+Keep company information away from unauthorized viewers.
+Report device loss or suspected compromise to IT support.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: IT Operations Manager
+
+
+================================================================================
+FILE: procedure_sales_discount_approval_policy.docx
+TYPE: DOCX
+Sales Discount Approval Procedure
+Department: Sales
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Maintain consistent discount decisions and commercial approvals.
+Procedure
+Identify the customer and associated sales opportunity.
+Calculate the proposed discount against the approved price.
+Submit the discount request with business justification.
+Record the approval before issuing the commercial proposal.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Sales Operations Manager
+
+
+================================================================================
+FILE: procedure_service_level_and_support_escalation_policy.docx
+TYPE: DOCX
+Service Level and Support Escalation Procedure
+Department: Customer Support
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Provide a consistent approach to support priority and escalation.
+Procedure
+Record the customer issue and service impact.
+Assign a category and priority.
+Route the ticket to the responsible team.
+Escalate overdue or high-impact issues and document resolution.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Support Operations Manager
+
+
+================================================================================
+FILE: procedure_vendor_management_policy.docx
+TYPE: DOCX
+Vendor Management Procedure
+Department: Procurement
+Document date: 2026-12-06
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+Purpose
+Promote consistent vendor selection and oversight.
+Procedure
+Document the business requirement.
+Collect vendor capability and risk information.
+Complete the required internal review.
+Record the selection decision and review schedule.
+Expected Outcome
+The activity is completed with the required records updated and relevant stakeholders informed.
+Document Ownership
+Procedure owner: Procurement Manager

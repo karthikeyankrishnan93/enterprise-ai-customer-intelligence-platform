@@ -1,0 +1,18 @@
+Employee Access Management Guide
+================================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. System access should follow the employee's approved job responsibilities.
+
+2. Access requests should identify the system and business justification.
+
+3. Managers and system owners should review access where required.
+
+4. Access should be updated when responsibilities change.
+
+5. Departing employee access should be handled through the approved offboarding process.

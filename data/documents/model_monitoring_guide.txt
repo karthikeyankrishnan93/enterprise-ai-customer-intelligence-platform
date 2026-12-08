@@ -1,0 +1,18 @@
+Machine Learning Model Monitoring Guide
+=======================================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. Model evaluation should use data that was not used for fitting.
+
+2. Preprocessing steps must be fitted only on training data.
+
+3. Classification monitoring should include suitable precision and recall metrics.
+
+4. Prediction drift should be investigated before model changes are deployed.
+
+5. Model outputs should be reviewed for limitations and business impact.

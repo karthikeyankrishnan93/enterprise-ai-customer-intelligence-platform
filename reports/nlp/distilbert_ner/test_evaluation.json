@@ -1,0 +1,60 @@
+{
+    "model_name": "distilbert-base-uncased",
+    "task": "Named Entity Recognition",
+    "checkpoint": "C:\\rovika_enterprise_ai_platform\\artifacts\\nlp\\distilbert_ner\\best_distilbert_ner_model.pt",
+    "checkpoint_epoch": 3,
+    "checkpoint_validation_loss": 0.00012277938482824655,
+    "device": "cpu",
+    "test_records": 500,
+    "evaluation_method": "Exact entity-level span matching",
+    "entity_types": [
+        "PERSON",
+        "DATE",
+        "MONEY"
+    ],
+    "overall": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "true_positive": 347,
+        "false_positive": 0,
+        "false_negative": 0,
+        "support": 347,
+        "predicted_count": 347
+    },
+    "macro_f1": 1.0,
+    "per_entity": {
+        "PERSON": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "true_positive": 50,
+            "false_positive": 0,
+            "false_negative": 0,
+            "support": 50,
+            "predicted_count": 50
+        },
+        "DATE": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "true_positive": 110,
+            "false_positive": 0,
+            "false_negative": 0,
+            "support": 110,
+            "predicted_count": 110
+        },
+        "MONEY": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "true_positive": 187,
+            "false_positive": 0,
+            "false_negative": 0,
+            "support": 187,
+            "predicted_count": 187
+        }
+    },
+    "token_accuracy": 1.0,
+    "valid_token_count": 28859
+}

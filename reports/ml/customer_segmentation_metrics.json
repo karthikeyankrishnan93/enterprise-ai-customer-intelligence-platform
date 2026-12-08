@@ -1,0 +1,59 @@
+{
+    "experiment": "Customer Segmentation",
+    "algorithm": "KMeans",
+    "customer_count": 500,
+    "feature_count": 10,
+    "numeric_features": [
+        "employee_count",
+        "monthly_fee",
+        "seats_purchased",
+        "seats_active",
+        "usage_hours_30d"
+    ],
+    "categorical_features": [
+        "industry",
+        "region",
+        "country",
+        "plan_type",
+        "contract_type"
+    ],
+    "candidate_cluster_counts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "inertia_scores": [
+        3424.491156530864,
+        3012.217814509261,
+        2790.3280295036807,
+        2655.654592455943,
+        2535.809850705895,
+        2432.225993787053,
+        2340.525244371913
+    ],
+    "silhouette_scores": [
+        0.13599836685363503,
+        0.14411444112670682,
+        0.12968060669303652,
+        0.12622042257824795,
+        0.11697695839926033,
+        0.11595911932844354,
+        0.11548899786129345
+    ],
+    "best_cluster_count": 3,
+    "best_silhouette_score": 0.14411444112670682,
+    "cluster_distribution": {
+        "0": 155,
+        "1": 215,
+        "2": 130
+    },
+    "random_state": 42,
+    "saved_model": "artifacts\\ml\\customer_segmentation_model.joblib",
+    "assignments_file": "reports\\ml\\customer_segments.csv",
+    "elbow_chart": "reports\\ml\\kmeans_elbow_method.png",
+    "silhouette_chart": "reports\\ml\\kmeans_silhouette_scores.png"
+}

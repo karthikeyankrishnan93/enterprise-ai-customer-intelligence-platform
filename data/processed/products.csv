@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price,is_active
+PROD001,Rovika Product 01,Analytics,1172.24,True
+PROD002,Rovika Product 02,Automation,1294.97,True
+PROD003,Rovika Product 03,Security,186.56,False
+PROD004,Rovika Product 04,Integration,1153.65,True
+PROD005,Rovika Product 05,Productivity,235.76,True
+PROD006,Rovika Product 06,Analytics,587.66,False
+PROD007,Rovika Product 07,Automation,983.6,True
+PROD008,Rovika Product 08,Security,692.95,True
+PROD009,Rovika Product 09,Integration,854.15,True
+PROD010,Rovika Product 10,Productivity,1250.07,True
+PROD011,Rovika Product 11,Analytics,1149.23,True
+PROD012,Rovika Product 12,Automation,1457.51,True
+PROD013,Rovika Product 13,Security,1178.66,True
+PROD014,Rovika Product 14,Integration,726.75,True
+PROD015,Rovika Product 15,Productivity,273.72,True
+PROD016,Rovika Product 16,Analytics,1129.91,False
+PROD017,Rovika Product 17,Automation,522.45,True
+PROD018,Rovika Product 18,Security,730.86,True
+PROD019,Rovika Product 19,Integration,238.39,True
+PROD020,Rovika Product 20,Productivity,379.02,True
+PROD021,Rovika Product 21,Analytics,683.87,True
+PROD022,Rovika Product 22,Automation,1065.38,True
+PROD023,Rovika Product 23,Security,1256.78,True
+PROD024,Rovika Product 24,Integration,611.84,True
+PROD025,Rovika Product 25,Productivity,1039.62,True

@@ -1,0 +1,151 @@
+{
+    "model": "Word2Vec",
+    "architecture": "Skip-gram",
+    "training_dataset": "C:\\rovika_enterprise_ai_platform\\data\\nlp\\processed\\support_tickets_train.jsonl",
+    "training_records": 3999,
+    "total_tokens": 187978,
+    "unique_tokens_before_min_count": 507,
+    "vocabulary_size": 507,
+    "configuration": {
+        "vector_size": 100,
+        "window": 5,
+        "min_count": 2,
+        "workers": 1,
+        "sg": 1,
+        "negative": 5,
+        "sample": 0.001,
+        "epochs": 20
+    },
+    "sample_similar_words": {
+        "account": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "am",
+                    "similarity": 0.4809
+                },
+                {
+                    "word": "about",
+                    "similarity": 0.4537
+                },
+                {
+                    "word": "hello",
+                    "similarity": 0.4399
+                },
+                {
+                    "word": "contacting",
+                    "similarity": 0.4394
+                },
+                {
+                    "word": "concern",
+                    "similarity": 0.4323
+                }
+            ]
+        },
+        "payment": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "status",
+                    "similarity": 0.6757
+                },
+                {
+                    "word": "gateway",
+                    "similarity": 0.675
+                },
+                {
+                    "word": "receipt",
+                    "similarity": 0.6638
+                },
+                {
+                    "word": "stuck",
+                    "similarity": 0.6317
+                },
+                {
+                    "word": "copy",
+                    "similarity": 0.6223
+                }
+            ]
+        },
+        "customer": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "channels",
+                    "similarity": 0.9234
+                },
+                {
+                    "word": "receiving",
+                    "similarity": 0.8638
+                },
+                {
+                    "word": "delay",
+                    "similarity": 0.7538
+                },
+                {
+                    "word": "clarify",
+                    "similarity": 0.6184
+                },
+                {
+                    "word": "customers",
+                    "similarity": 0.6016
+                }
+            ]
+        },
+        "refund": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "processed",
+                    "similarity": 0.7684
+                },
+                {
+                    "word": "successfully",
+                    "similarity": 0.75
+                },
+                {
+                    "word": "communication",
+                    "similarity": 0.7133
+                },
+                {
+                    "word": "company",
+                    "similarity": 0.6725
+                },
+                {
+                    "word": "been",
+                    "similarity": 0.6393
+                }
+            ]
+        },
+        "service": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "arrangements",
+                    "similarity": 0.6947
+                },
+                {
+                    "word": "currently",
+                    "similarity": 0.6836
+                },
+                {
+                    "word": "disrupted",
+                    "similarity": 0.6715
+                },
+                {
+                    "word": "explaining",
+                    "similarity": 0.6568
+                },
+                {
+                    "word": "failing",
+                    "similarity": 0.6455
+                }
+            ]
+        }
+    },
+    "artifacts": {
+        "model": "C:\\rovika_enterprise_ai_platform\\artifacts\\nlp\\word2vec_model.model",
+        "vectors": "C:\\rovika_enterprise_ai_platform\\artifacts\\nlp\\word2vec_vectors.kv"
+    },
+    "evaluation_note": "Word similarity results are exploratory. They are not classification accuracy metrics."
+}

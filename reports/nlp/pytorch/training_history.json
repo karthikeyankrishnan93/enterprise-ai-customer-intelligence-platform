@@ -1,0 +1,240 @@
+{
+    "device": "cpu",
+    "epochs_requested": 10,
+    "epochs_completed": 10,
+    "best_epoch": 10,
+    "best_validation_loss": 0.0036448868170023676,
+    "checkpoint": "C:\\rovika_enterprise_ai_platform\\artifacts\\nlp\\pytorch\\best_ticket_bilstm.pt",
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 1.0673496375891172,
+            "validation_loss": 0.6272981480923955,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 0.7465069860279441,
+                    "macro_f1": 0.7497774682601946
+                },
+                "priority": {
+                    "accuracy": 0.8323353293413174,
+                    "macro_f1": 0.807212039077881
+                },
+                "sentiment": {
+                    "accuracy": 0.7524950099800399,
+                    "macro_f1": 0.5494344365312107
+                },
+                "intent": {
+                    "accuracy": 0.8363273453093812,
+                    "macro_f1": 0.8286671256470236
+                }
+            }
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.37327145832230013,
+            "validation_loss": 0.18144422873646437,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 0.9401197604790419,
+                    "macro_f1": 0.9390503345474949
+                },
+                "priority": {
+                    "accuracy": 0.9940119760479041,
+                    "macro_f1": 0.9954637785449477
+                },
+                "sentiment": {
+                    "accuracy": 0.9880239520958084,
+                    "macro_f1": 0.9831364909290149
+                },
+                "intent": {
+                    "accuracy": 0.9940119760479041,
+                    "macro_f1": 0.9951150168002068
+                }
+            }
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.1260054548883265,
+            "validation_loss": 0.06558213089992425,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 0.9880239520958084,
+                    "macro_f1": 0.9832425892316999
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        },
+        {
+            "epoch": 4,
+            "train_loss": 0.05648922466000607,
+            "validation_loss": 0.03134111767103096,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        },
+        {
+            "epoch": 5,
+            "train_loss": 0.029530820326619252,
+            "validation_loss": 0.016772164496595035,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        },
+        {
+            "epoch": 6,
+            "train_loss": 0.01970212185947738,
+            "validation_loss": 0.011354093363661014,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        },
+        {
+            "epoch": 7,
+            "train_loss": 0.015925091700863616,
+            "validation_loss": 0.034027986050009014,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 0.998003992015968,
+                    "macro_f1": 0.997161812546428
+                },
+                "intent": {
+                    "accuracy": 0.9660678642714571,
+                    "macro_f1": 0.9718814893551468
+                }
+            }
+        },
+        {
+            "epoch": 8,
+            "train_loss": 0.015044444815632283,
+            "validation_loss": 0.006136491443932116,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        },
+        {
+            "epoch": 9,
+            "train_loss": 0.008334081221272212,
+            "validation_loss": 0.004565265607795197,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        },
+        {
+            "epoch": 10,
+            "train_loss": 0.0065262606786668795,
+            "validation_loss": 0.0036448868170023676,
+            "validation_metrics": {
+                "category": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "priority": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "sentiment": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                },
+                "intent": {
+                    "accuracy": 1.0,
+                    "macro_f1": 1.0
+                }
+            }
+        }
+    ]
+}

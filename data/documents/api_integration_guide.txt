@@ -1,0 +1,18 @@
+External API Integration Guide
+==============================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. API integrations should use documented endpoints and approved credentials.
+
+2. Requests should define connection and response timeouts.
+
+3. HTTP error responses should be handled explicitly.
+
+4. Transient failures may be retried with bounded exponential backoff.
+
+5. Logs must not expose API keys, passwords, or sensitive customer data.

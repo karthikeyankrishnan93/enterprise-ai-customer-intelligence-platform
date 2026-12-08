@@ -1,0 +1,6 @@
+﻿employee_id,department,job_title,joining_date,employment_status,work_location
+EMP-001,Sales,Account Manager,2024-02-12,Active,Coimbatore
+EMP-002,Human Resources,HR Executive,2023-07-10,Active,Chennai
+EMP-003,Engineering,Software Engineer,2025-01-15,Active,Bengaluru
+EMP-004,Customer Support,Support Analyst,2024-09-01,Active,Coimbatore
+EMP-005,Finance,Finance Analyst,2022-11-21,Active,Chennai

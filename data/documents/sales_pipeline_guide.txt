@@ -1,0 +1,18 @@
+Sales Pipeline Management Guide
+===============================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. A sales opportunity should have a customer, owner, value, and current stage.
+
+2. Opportunity stages must reflect the latest verified sales activity.
+
+3. Expected close dates should be updated when customer timelines change.
+
+4. Discount requests should follow the documented approval process.
+
+5. Pipeline reports should distinguish actual revenue from forecast revenue.

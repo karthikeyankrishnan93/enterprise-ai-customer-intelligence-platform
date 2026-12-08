@@ -1,0 +1,18 @@
+Customer Churn Indicator Guide
+==============================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. Churn analysis estimates the possibility that a customer may stop using a service.
+
+2. Reduced product usage can be an indicator of declining engagement.
+
+3. Repeated unresolved support issues may indicate customer dissatisfaction.
+
+4. Payment delays and contract changes can provide additional business signals.
+
+5. Predictions should support human review and must not be treated as certain outcomes.

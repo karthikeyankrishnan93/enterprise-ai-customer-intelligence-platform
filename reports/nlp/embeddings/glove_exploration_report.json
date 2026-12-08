@@ -1,0 +1,146 @@
+{
+    "model": "GloVe",
+    "pretrained_model": "glove-wiki-gigaword-50",
+    "training_dataset": "C:\\rovika_enterprise_ai_platform\\data\\nlp\\processed\\support_tickets_train.jsonl",
+    "training_records": 3999,
+    "vector_dimensions": 50,
+    "pretrained_vocabulary_size": 400000,
+    "coverage": {
+        "unique_training_words": 507,
+        "covered_unique_words": 507,
+        "missing_unique_words": 0,
+        "vocabulary_coverage_percent": 100.0,
+        "total_training_tokens": 187978,
+        "covered_training_tokens": 187978,
+        "token_coverage_percent": 100.0,
+        "missing_words_sample": []
+    },
+    "similar_word_analysis": {
+        "account": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "accounts",
+                    "similarity": 0.9465
+                },
+                {
+                    "word": "value",
+                    "similarity": 0.8166
+                },
+                {
+                    "word": "interest",
+                    "similarity": 0.7794
+                },
+                {
+                    "word": "moreover",
+                    "similarity": 0.7764
+                },
+                {
+                    "word": "actual",
+                    "similarity": 0.7762
+                }
+            ]
+        },
+        "payment": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "payments",
+                    "similarity": 0.9266
+                },
+                {
+                    "word": "compensation",
+                    "similarity": 0.8535
+                },
+                {
+                    "word": "pay",
+                    "similarity": 0.84
+                },
+                {
+                    "word": "fees",
+                    "similarity": 0.8366
+                },
+                {
+                    "word": "refund",
+                    "similarity": 0.8112
+                }
+            ]
+        },
+        "customer": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "customers",
+                    "similarity": 0.8551
+                },
+                {
+                    "word": "employee",
+                    "similarity": 0.7856
+                },
+                {
+                    "word": "provider",
+                    "similarity": 0.7601
+                },
+                {
+                    "word": "business",
+                    "similarity": 0.7527
+                },
+                {
+                    "word": "ups",
+                    "similarity": 0.7518
+                }
+            ]
+        },
+        "refund": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "refunds",
+                    "similarity": 0.9187
+                },
+                {
+                    "word": "payment",
+                    "similarity": 0.8112
+                },
+                {
+                    "word": "reimbursement",
+                    "similarity": 0.7658
+                },
+                {
+                    "word": "payments",
+                    "similarity": 0.7575
+                },
+                {
+                    "word": "fees",
+                    "similarity": 0.7514
+                }
+            ]
+        },
+        "service": {
+            "status": "Available",
+            "similar_words": [
+                {
+                    "word": "services",
+                    "similarity": 0.9041
+                },
+                {
+                    "word": "provided",
+                    "similarity": 0.7984
+                },
+                {
+                    "word": "private",
+                    "similarity": 0.7883
+                },
+                {
+                    "word": "travel",
+                    "similarity": 0.765
+                },
+                {
+                    "word": "provides",
+                    "similarity": 0.7632
+                }
+            ]
+        }
+    },
+    "evaluation_note": "Coverage and similarity are exploratory measurements. They are not ticket classification performance metrics."
+}

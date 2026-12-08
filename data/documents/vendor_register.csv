@@ -1,0 +1,5 @@
+﻿vendor_id,vendor_name,service_type,risk_level,review_date,vendor_status
+VEN-001,Northstar Cloud,Cloud Hosting,Medium,2026-09-01,Active
+VEN-002,SecureMail Services,Email,Low,2026-09-05,Active
+VEN-003,DataBridge API,Integration,High,2026-09-10,Under Review
+VEN-004,OfficeWorks,Facilities,Low,2026-09-15,Active

@@ -1,0 +1,41 @@
+{
+    "dataset": "data\\nlp\\raw\\support_tickets_nlp.json",
+    "expected_records": 5000,
+    "actual_records": 5000,
+    "record_count_matches": true,
+    "duplicate_ticket_ids": 0,
+    "duplicate_ticket_texts": 0,
+    "unique_ticket_text_count": 5000,
+    "invalid_record_count": 0,
+    "valid_record_count": 5000,
+    "category_distribution": {
+        "Account": 1000,
+        "Billing": 1000,
+        "Feature Request": 1000,
+        "General": 1000,
+        "Technical": 1000
+    },
+    "priority_distribution": {
+        "Critical": 598,
+        "High": 1208,
+        "Low": 1576,
+        "Medium": 1618
+    },
+    "sentiment_distribution": {
+        "Negative": 2216,
+        "Neutral": 1803,
+        "Positive": 981
+    },
+    "intent_distribution": {
+        "Complaint": 983,
+        "Incident": 1011,
+        "Question": 1597,
+        "Request": 1409
+    },
+    "entity_counts": {
+        "DATE": 5000,
+        "MONEY": 5000,
+        "PERSON": 5000
+    },
+    "invalid_record_examples": []
+}

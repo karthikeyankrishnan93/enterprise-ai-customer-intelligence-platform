@@ -1,0 +1,6 @@
+﻿Rovika Technologies - Company Policy
+
+Employees must protect customer information and maintain data confidentiality.
+Customer records must only be accessed for authorized business purposes.
+All security incidents must be reported to the IT security team.
+Customer information must not be shared with unauthorized persons.

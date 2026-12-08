@@ -1,0 +1,18 @@
+Business Data Quality Guide
+===========================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. Duplicate records should be identified using appropriate business keys.
+
+2. Missing values should be measured before selecting an imputation strategy.
+
+3. Dates and numeric fields should use consistent data types.
+
+4. Join keys should be checked for null values and inconsistent formats.
+
+5. Data quality reports should record row counts and transformation outcomes.

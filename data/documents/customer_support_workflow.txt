@@ -1,0 +1,18 @@
+Customer Support Workflow
+=========================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. A support ticket begins when a customer reports a problem through an approved channel.
+
+2. The support team records the customer reference, issue description, category, and impact.
+
+3. The ticket is assigned to a responsible team based on its category and priority.
+
+4. The assigned team investigates the issue and records meaningful progress updates.
+
+5. Before closure, the resolution and customer communication must be documented.

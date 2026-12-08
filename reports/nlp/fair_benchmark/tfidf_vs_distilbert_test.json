@@ -1,0 +1,79 @@
+{
+    "comparison": "TF-IDF vs DistilBERT",
+    "dataset": "support_tickets_test.jsonl",
+    "test_sample_count": 500,
+    "same_test_records_verified": true,
+    "label_columns": [
+        "category",
+        "priority",
+        "sentiment",
+        "intent"
+    ],
+    "distilbert_checkpoint_epoch": 3,
+    "tasks": {
+        "category": {
+            "tfidf": {
+                "accuracy": 1.0,
+                "macro_precision": 1.0,
+                "macro_recall": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "distilbert": {
+                "accuracy": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "macro_f1_difference_distilbert_minus_tfidf": 0.0,
+            "higher_macro_f1": "Tie"
+        },
+        "priority": {
+            "tfidf": {
+                "accuracy": 1.0,
+                "macro_precision": 1.0,
+                "macro_recall": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "distilbert": {
+                "accuracy": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "macro_f1_difference_distilbert_minus_tfidf": 0.0,
+            "higher_macro_f1": "Tie"
+        },
+        "sentiment": {
+            "tfidf": {
+                "accuracy": 1.0,
+                "macro_precision": 1.0,
+                "macro_recall": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "distilbert": {
+                "accuracy": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "macro_f1_difference_distilbert_minus_tfidf": 0.0,
+            "higher_macro_f1": "Tie"
+        },
+        "intent": {
+            "tfidf": {
+                "accuracy": 1.0,
+                "macro_precision": 1.0,
+                "macro_recall": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "distilbert": {
+                "accuracy": 1.0,
+                "macro_f1": 1.0,
+                "weighted_f1": 1.0
+            },
+            "macro_f1_difference_distilbert_minus_tfidf": 0.0,
+            "higher_macro_f1": "Tie"
+        }
+    }
+}

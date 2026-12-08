@@ -1,0 +1,18 @@
+Customer Billing Support Guide
+==============================
+Company: Rovika Technologies
+Document date: 2026-12-06
+
+This is a fictional assessment document created for the Rovika Technologies Enterprise AI project. It is not a real company policy or legal document.
+
+Knowledge Guide
+
+1. Billing enquiries should be linked to the relevant customer and invoice.
+
+2. Support staff should verify invoice dates, amounts, and payment status.
+
+3. Disputed charges should be routed to the finance team.
+
+4. Only authorized finance staff may approve billing adjustments.
+
+5. Customer communication should record the outcome and next action.

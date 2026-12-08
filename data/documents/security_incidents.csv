@@ -1,0 +1,5 @@
+﻿incident_id,incident_type,severity,reported_date,owner_team,incident_status
+INC-001,Suspicious Login,Medium,2026-10-01,IT Security,Closed
+INC-002,Phishing Report,High,2026-10-05,IT Security,Investigating
+INC-003,Device Loss,High,2026-10-11,IT Operations,Resolved
+INC-004,Access Misconfiguration,Critical,2026-10-19,IT Security,Escalated

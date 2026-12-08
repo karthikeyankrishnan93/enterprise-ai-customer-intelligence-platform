@@ -1,0 +1,6 @@
+﻿product_id,product_name,category,monthly_price,support_tier,availability
+PRD-001,Rovika CRM,Customer Management,2500,Standard,Available
+PRD-002,Rovika Analytics,Analytics,4200,Premium,Available
+PRD-003,Rovika Desk,Customer Support,1800,Standard,Available
+PRD-004,Rovika Secure,Security,3200,Premium,Available
+PRD-005,Rovika Connect,Integration,2100,Standard,Available

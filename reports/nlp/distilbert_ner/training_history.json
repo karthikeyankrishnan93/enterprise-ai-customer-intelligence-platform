@@ -1,0 +1,48 @@
+{
+    "model_name": "distilbert-base-uncased",
+    "task": "Named Entity Recognition",
+    "entity_types": [
+        "PERSON",
+        "DATE",
+        "MONEY"
+    ],
+    "labels": [
+        "O",
+        "B-PERSON",
+        "I-PERSON",
+        "B-DATE",
+        "I-DATE",
+        "B-MONEY",
+        "I-MONEY"
+    ],
+    "device": "cpu",
+    "train_records": 3999,
+    "validation_records": 501,
+    "epochs_requested": 3,
+    "batch_size": 8,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "frozen_transformer_layers": 5,
+    "trainable_parameters": 7093255,
+    "max_length": 128,
+    "epoch_metrics": [
+        {
+            "epoch": 1,
+            "train_loss": 0.10439051696984097,
+            "validation_loss": 0.0008365362198905102
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.0016724916244857013,
+            "validation_loss": 0.00023386661967610023
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.00075736983778188,
+            "validation_loss": 0.00012277938482824655
+        }
+    ],
+    "best_epoch": 3,
+    "best_validation_loss": 0.00012277938482824655,
+    "checkpoint": "C:\\rovika_enterprise_ai_platform\\artifacts\\nlp\\distilbert_ner\\best_distilbert_ner_model.pt"
+}

@@ -1,0 +1,5 @@
+﻿leave_id,employee_id,leave_type,start_date,end_date,approval_status
+LEV-001,EMP-001,Annual,2026-12-10,2026-12-12,Approved
+LEV-002,EMP-002,Sick,2026-11-04,2026-11-04,Approved
+LEV-003,EMP-003,Annual,2026-12-20,2026-12-22,Pending
+LEV-004,EMP-004,Personal,2026-11-18,2026-11-18,Rejected

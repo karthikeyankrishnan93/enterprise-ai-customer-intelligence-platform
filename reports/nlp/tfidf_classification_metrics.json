@@ -1,0 +1,316 @@
+{
+    "category": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "classification_report": {
+            "Account": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 87.0
+            },
+            "Billing": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 102.0
+            },
+            "Feature Request": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 102.0
+            },
+            "General": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 118.0
+            },
+            "Technical": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 92.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            },
+            "weighted avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                87,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                102,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                102,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                118,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                92
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "Account",
+            "Billing",
+            "Feature Request",
+            "General",
+            "Technical"
+        ],
+        "training_records": 3999,
+        "validation_records": 501
+    },
+    "priority": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "classification_report": {
+            "Critical": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 52.0
+            },
+            "High": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 117.0
+            },
+            "Low": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 176.0
+            },
+            "Medium": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 156.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            },
+            "weighted avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                52,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                117,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                176,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                156
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "Critical",
+            "High",
+            "Low",
+            "Medium"
+        ],
+        "training_records": 3999,
+        "validation_records": 501
+    },
+    "sentiment": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "classification_report": {
+            "Negative": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 224.0
+            },
+            "Neutral": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 193.0
+            },
+            "Positive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 84.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            },
+            "weighted avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                224,
+                0,
+                0
+            ],
+            [
+                0,
+                193,
+                0
+            ],
+            [
+                0,
+                0,
+                84
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "Negative",
+            "Neutral",
+            "Positive"
+        ],
+        "training_records": 3999,
+        "validation_records": 501
+    },
+    "intent": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "classification_report": {
+            "Complaint": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 99.0
+            },
+            "Incident": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 87.0
+            },
+            "Question": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 183.0
+            },
+            "Request": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 132.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            },
+            "weighted avg": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 501.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                99,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                87,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                183,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                132
+            ]
+        ],
+        "confusion_matrix_labels": [
+            "Complaint",
+            "Incident",
+            "Question",
+            "Request"
+        ],
+        "training_records": 3999,
+        "validation_records": 501
+    }
+}
