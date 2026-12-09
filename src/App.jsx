@@ -20,8 +20,8 @@ const navigation = [
 
 function App() {
   const [page, setPage] = useState("dashboard");
-  const [apiKey, setApiKey] = useState("");
-  const [reviewerKey, setReviewerKey] = useState("");
+  const [apiKey, setApiKey] = useState(() => sessionStorage.getItem("rovika_api_key") || "");
+  const [reviewerKey, setReviewerKey] = useState(() => sessionStorage.getItem("rovika_reviewer_key") || "");
   const [health, setHealth] = useState("Checking");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -44,6 +44,9 @@ function App() {
     usage_hours_30d: 120,
     industry: "Technology",
     region: "India",
+    country: "India",
+    plan_type: "Business",
+    contract_type: "Annual",
     payment_delays_90d: 0,
     support_tickets_90d: 2,
     inactivity_days: 3,
@@ -358,6 +361,9 @@ function App() {
           "usage_hours_30d",
           "industry",
           "region",
+          "country",
+          "plan_type",
+          "contract_type",
         ];
 
         let selectedFields = [...baseFields];
@@ -1177,7 +1183,7 @@ function App() {
                     autoComplete="off"
                   />
                   <small>
-                    Used for protected API requests. Kept in page memory only.
+                    Used for protected API requests. Saved for this browser tab session.
                   </small>
                 </div>
 
@@ -1196,8 +1202,21 @@ function App() {
                 </div>
 
                 <button
+                  className="primary-button"
+                  onClick={() => {
+                    sessionStorage.setItem("rovika_api_key", apiKey);
+                    sessionStorage.setItem("rovika_reviewer_key", reviewerKey);
+                    setError("");
+                  }}
+                >
+                  Save Credentials
+                </button>
+
+                <button
                   className="secondary-button"
                   onClick={() => {
+                    sessionStorage.removeItem("rovika_api_key");
+                    sessionStorage.removeItem("rovika_reviewer_key");
                     setApiKey("");
                     setReviewerKey("");
                     setError("");
