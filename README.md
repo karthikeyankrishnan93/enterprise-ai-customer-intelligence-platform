@@ -198,7 +198,7 @@ rovika_enterprise_ai_platform/
 ### 5.2 Clone Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/karthikeyankrishnan93/enterprise-ai-customer-intelligence-platform.git rovika_enterprise_ai_platform
 cd rovika_enterprise_ai_platform
 ```
 
